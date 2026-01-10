@@ -1021,7 +1021,6 @@ h1, h2, h3, h4, h5, h6 {
   .footer__columns-body {
     display: -ms-grid;
     display: grid;
-    -ms-grid-columns: (1fr)[3];
     grid-template-columns: repeat(3, 1fr);
     row-gap: 56px;
   }
