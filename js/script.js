@@ -44,6 +44,13 @@ menuItems.forEach(item => {
 });
 
 
+document.querySelectorAll('.question__text-body').forEach(question => {
+    question.addEventListener("click", (event) =>  {
+       question.closest('.question').classList.toggle('active');
+    });
+});
+
+
 
 
 const storiesSlider = new Swiper('.slider-stories', {
